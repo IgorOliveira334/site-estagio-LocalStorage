@@ -5,12 +5,12 @@ Projeto web desenvolvido para simular uma plataforma de consulta a oportunidades
 ## Funcionalidades
 
 - Formulário de cadastro de usuário.
-- Preenchimento de endereço a partir do CEP com integração à API ViaCEP.
-- Validação básica dos campos e confirmação de senha no formulário.
+- Consulta de endereço por CEP com a API ViaCEP.
+- Validação básica dos campos e confirmação de senha.
 - Tela de login demonstrativa.
 - Exibição de informações do usuário após o acesso.
-- Apresentação de oportunidades de estágio com links para páginas externas.
-- Persistência de informações no navegador por meio da Web Storage API (localStorage).
+- Apresentação de oportunidades com links para páginas externas.
+- Armazenamento de dados no navegador por meio da Web Storage API (`localStorage`).
 
 ## Tecnologias
 
@@ -26,30 +26,39 @@ Projeto web desenvolvido para simular uma plataforma de consulta a oportunidades
 
 ## Estrutura do projeto
 
-- css — folhas de estilo.
-- img — imagens utilizadas nas páginas.
-- cadastro.html — formulário de cadastro.
-- home.html — página inicial.
-- login.html — tela de acesso.
-- logado.html, logado2.html e logado3.html — páginas após o acesso.
-- script.js — lógica de formulários, consulta de CEP e armazenamento.
-- README.md — documentação.
+- `css/` — folhas de estilo.
+- `img/` — imagens utilizadas nas páginas.
+- `cadastro.html` — formulário de cadastro.
+- `home.html` — página inicial.
+- `login.html` — tela de acesso.
+- `logado.html`, `logado2.html` e `logado3.html` — páginas após o acesso.
+- `script.js` — lógica de formulários, consulta de CEP e armazenamento.
 
 ## Como executar
 
-O projeto é composto por arquivos estáticos e pode ser executado localmente.
+O projeto utiliza arquivos estáticos e pode ser executado localmente.
 
-1. Clone o repositório: https://github.com/IgorOliveira334/site-estagio-LocalStorage
-2. Abra a pasta site-estagio-LocalStorage-main.
-3. Abra home.html no navegador ou utilize uma extensão de servidor local, como Live Server, no Visual Studio Code.
+1. Clone o repositório:
+
+   ```bash
+   git clone https://github.com/IgorOliveira334/site-estagio-LocalStorage.git
+   ```
+
+2. Entre na pasta do projeto:
+
+   ```bash
+   cd site-estagio-LocalStorage/site-estagio-LocalStorage-main
+   ```
+
+3. Abra `home.html` no navegador ou utilize uma extensão de servidor local, como Live Server, no Visual Studio Code.
 
 A consulta de CEP depende de conexão com a internet e da disponibilidade da API ViaCEP.
 
-## Sobre o armazenamento local
+## Armazenamento local e segurança
 
-O projeto utiliza localStorage para manter os dados de demonstração no próprio navegador. Essas informações ficam associadas ao navegador e ao dispositivo utilizados, não em um banco de dados remoto.
+O projeto utiliza `localStorage` para manter dados de demonstração no próprio navegador. Essas informações ficam associadas ao navegador e ao dispositivo utilizados, não a um banco de dados remoto.
 
-> **Aviso de segurança:** a implementação atual é educacional. O código armazena a senha no localStorage sem proteção adequada. Não utilize senhas reais, dados pessoais sensíveis ou esta implementação como sistema de autenticação em produção. Em aplicações reais, a autenticação deve ser feita por um backend, com armazenamento seguro de senhas e gerenciamento adequado de sessão.
+> **Aviso:** esta implementação tem finalidade educacional. O armazenamento de senhas no `localStorage` não é adequado para autenticação real. Não utilize senhas reais nem dados pessoais sensíveis neste projeto. Em aplicações reais, a autenticação deve ser implementada por um backend, com armazenamento seguro de senhas e gerenciamento adequado de sessão.
 
 ## Objetivo
 
@@ -59,5 +68,6 @@ Praticar fundamentos de desenvolvimento Front-End, manipulação do DOM, valida�
 
 **Igor Oliveira**
 
-- GitHub: [IgorOliveira334](https://github.com/IgorOliveira334)
-- LinkedIn: [Perfil profissional](https://www.linkedin.com/in/igor-oliveira-15b949320/)
+- [GitHub](https://github.com/IgorOliveira334)
+- [LinkedIn](https://www.linkedin.com/in/igor-oliveira-15b949320/)
+- [E-mail](mailto:igor.oliveira.7780@gmail.com)
