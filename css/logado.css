@@ -1,0 +1,366 @@
+
+:root {
+  --cor-principal: #6c63fd;
+  --cor-principal-escura: #5149d8;
+  --cor-fundo: #f8f8fc;
+  --cor-texto: #222222;
+  --cor-branco: #ffffff;
+  --cor-borda: #e5e5ef;
+  --cor-secundaria: #555555;
+  --cor-sombra: 0 4px 16px rgba(30, 30, 70, 0.08);
+  --cor-sombra-hover: 0 8px 24px rgba(30, 30, 70, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  font-family: "Quicksand", sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #f5a623;
+  outline-offset: 4px;
+}
+
+.container-fluid {
+  padding: 0;
+}
+
+#barra-lateral {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  width: 25%;
+  height: 100vh;
+  min-height: 100vh;
+  padding: 24px 20px;
+  overflow-y: auto;
+  background-color: var(--cor-principal);
+}
+
+#barra-lateral .navbar-brand {
+  display: block;
+  width: 100%;
+  margin: 0 auto 20px;
+  text-align: center;
+}
+
+#barra-lateral .navbar-brand a {
+  display: inline-block;
+  max-width: 100%;
+}
+
+#barra-lateral .navbar-brand img {
+  display: block;
+  width: min(100%, 200px);
+  height: auto;
+  max-height: 200px;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+#barra-lateral .nav {
+  width: 100%;
+}
+
+#barra-lateral .nav-item {
+  width: 100%;
+}
+
+#barra-lateral .nav-link {
+  margin: 10px 0;
+  color: var(--cor-branco);
+  font-size: 18px;
+}
+
+#barra-lateral .btn-custom {
+  padding: 12px;
+  margin-top: 16px;
+  border: 2px solid var(--cor-branco);
+  border-radius: 16px;
+  background-color: var(--cor-branco);
+  color: var(--cor-principal-escura);
+  font-size: 15px;
+  font-weight: 800;
+  text-align: center;
+  cursor: default;
+}
+
+#barra-lateral li .icone {
+  text-align: center;
+}
+
+#barra-lateral li .bi-arrow-down,
+#barra-lateral li .bi-arrow-return-right {
+  color: var(--cor-branco);
+  font-size: clamp(32px, 5vw, 65px);
+}
+
+#barra-lateral li .bi-arrow-return-right {
+  position: relative;
+  left: 10px;
+}
+
+#main-content {
+  width: 75%;
+  min-height: 100vh;
+  margin-left: 25%;
+  padding: 32px clamp(18px, 4vw, 48px);
+}
+
+#main-content h1 {
+  margin: 0 0 12px;
+  padding: 0;
+  color: var(--cor-texto);
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 900;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+#main-content h2 {
+  color: var(--cor-texto);
+  overflow-wrap: anywhere;
+}
+
+#main-content > p {
+  max-width: 850px;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+#main-content hr {
+  margin: 24px 0;
+  border-color: var(--cor-borda);
+  opacity: 1;
+}
+
+#main-content .card {
+  padding: 20px;
+  margin: 20px 0;
+  border: 1px solid var(--cor-borda);
+  border-radius: 16px;
+  background-color: var(--cor-branco);
+  box-shadow: var(--cor-sombra);
+  font-size: 16px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#main-content .card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--cor-sombra-hover);
+}
+
+#main-content .card-body {
+  min-width: 0;
+  padding: 8px;
+}
+
+#main-content .card-title {
+  margin-bottom: 10px;
+  font-size: 23px;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+#main-content .subtitulo-empresa {
+  margin-bottom: 12px;
+  color: var(--cor-secundaria);
+  font-size: 17px;
+  font-weight: 600;
+}
+
+#main-content .card-text,
+#main-content .texto-escuro {
+  color: #333333;
+  font-size: 15px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+#main-content .texto-escuro {
+  font-weight: 700;
+}
+
+#main-content .card a {
+  display: inline-block;
+  max-width: 100%;
+  padding: 11px 18px;
+  margin-top: 8px;
+  border: 2px solid var(--cor-principal);
+  border-radius: 10px;
+  background-color: var(--cor-principal);
+  color: var(--cor-branco);
+  font-size: 15px;
+  font-weight: 800;
+  text-align: center;
+  overflow-wrap: anywhere;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#main-content .card a:hover {
+  background-color: var(--cor-branco);
+  color: var(--cor-principal);
+}
+
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 5px;
+  margin: 32px 0;
+}
+
+.pagination .page-link {
+  border-radius: 8px;
+  color: var(--cor-principal);
+  font-weight: 700;
+}
+
+.pagination .page-link:hover {
+  background-color: #eeedff;
+  color: var(--cor-principal-escura);
+}
+
+.pagination .page-item.active .page-link {
+  border-color: var(--cor-principal);
+  background-color: var(--cor-principal);
+  color: var(--cor-branco);
+}
+
+.pagination .page-item.disabled .page-link {
+  color: #888888;
+}
+
+@media (max-width: 991px) {
+  #barra-lateral {
+    position: relative;
+    width: 100%;
+    height: auto;
+    min-height: auto;
+    padding: 20px;
+  }
+
+  #barra-lateral .navbar-brand img {
+    width: 150px;
+    max-height: 150px;
+  }
+
+  #barra-lateral .btn-custom {
+    max-width: 500px;
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  #barra-lateral li .bi-arrow-down,
+  #barra-lateral li .bi-arrow-return-right {
+    font-size: 38px;
+  }
+
+  #main-content {
+    width: 100%;
+    min-height: auto;
+    margin-left: 0;
+    padding: 28px 24px;
+  }
+}
+
+@media (max-width: 576px) {
+  #barra-lateral {
+    padding: 16px;
+  }
+
+  #barra-lateral .navbar-brand img {
+    width: 125px;
+    max-height: 125px;
+  }
+
+  #barra-lateral .btn-custom {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  #barra-lateral li .bi-arrow-down,
+  #barra-lateral li .bi-arrow-return-right {
+    font-size: 30px;
+  }
+
+  #main-content {
+    padding: 22px 15px;
+  }
+
+  #main-content h1 {
+    font-size: 28px;
+  }
+
+  #main-content > p {
+    font-size: 14px;
+  }
+
+  #main-content .card {
+    padding: 12px;
+    margin: 16px 0;
+  }
+
+  #main-content .card-title {
+    font-size: 20px;
+  }
+
+  #main-content .subtitulo-empresa {
+    font-size: 15px;
+  }
+
+  #main-content .card-text,
+  #main-content .texto-escuro {
+    font-size: 14px;
+  }
+
+  #main-content .card a {
+    display: block;
+    width: 100%;
+    padding: 12px;
+  }
+
+  .pagination {
+    gap: 2px;
+  }
+
+  .pagination .page-link {
+    padding: 8px 11px;
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

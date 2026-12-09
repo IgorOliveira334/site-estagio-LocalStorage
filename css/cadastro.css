@@ -1,0 +1,279 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #F8F8F8;
+  font-family: 'Quicksand', sans-serif;
+  min-height: 100vh;
+  color: #222222;
+}
+
+.container {
+  background-color: #FFFFFF;
+  margin: 40px auto;
+  padding: 24px;
+  border-radius: 30px;
+  box-shadow: 0 15px 60px rgba(1, 1, 1, 0.15);
+  animation: slideInUp 0.8s ease both;
+}
+
+.container h1 {
+  margin-top: 30px;
+  font-weight: 900;
+}
+
+.background {
+  background: url("../img/hello.svg") no-repeat center;
+  background-size: contain;
+  min-height: 350px;
+  height: 100%;
+  animation: slideInFromRight 0.8s ease both;
+}
+
+input[type="email"],
+input[type="password"],
+input[type="text"],
+input[type="number"] {
+  border: none;
+  border-bottom: 1px solid #EEEEEE;
+  border-radius: 0;
+  padding: 10px;
+  background-color: transparent;
+  transition: border-color 0.2s ease;
+}
+
+input[type="text"] {
+  text-transform: none;
+}
+
+#nome,
+#sobrenome,
+#rua,
+#bairro,
+#cidade {
+  text-transform: capitalize;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="text"]:focus,
+input[type="number"]:focus {
+  box-shadow: none;
+  border-color: #6C63FD;
+  outline: none;
+}
+
+input[readonly] {
+  outline: none;
+  cursor: default;
+  background-color: #F8F8F8;
+}
+
+input[type="checkbox"]:checked {
+  background-color: #6C63FD;
+  border-color: #6C63FD;
+}
+
+input[type="checkbox"]:focus-visible {
+  outline: 2px solid #6C63FD;
+  outline-offset: 3px;
+  box-shadow: none;
+}
+
+form h1 {
+  font-weight: 900;
+}
+
+.pd-form {
+  padding-top: 60px;
+}
+
+.cadastro a {
+  color: #222222;
+  font-weight: 900;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.cadastro a:hover {
+  color: #6C63FD;
+}
+
+.cadastro a:focus-visible,
+.termos a:focus-visible,
+#logo a:focus-visible {
+  outline: 2px solid #6C63FD;
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+
+.termos a {
+  color: #222222;
+  text-decoration: none;
+  border-bottom: 1px solid #222222;
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.termos a:hover {
+  color: #6C63FD;
+  border-color: #6C63FD;
+}
+
+button.btn {
+  background-color: #6C63FD;
+  color: #FFFFFF;
+  padding: 10px 16px;
+  border: 2px solid #6C63FD;
+  width: 100%;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+button.btn:hover {
+  background-color: #FFFFFF;
+  color: #6C63FD;
+  border-color: #6C63FD;
+}
+
+button.btn:focus-visible {
+  outline: 3px solid #6C63FD;
+  outline-offset: 4px;
+  box-shadow: none;
+}
+
+.bi-check-lg {
+  position: relative;
+  top: 1px;
+}
+
+.bi-arrow-up-right {
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.col-md-6 {
+  position: relative;
+}
+
+#logo {
+  position: absolute;
+  top: -10px;
+  right: 20px;
+  display: inline-block;
+  animation: slideInFromRight 0.8s ease both;
+}
+
+#logo img {
+  width: 160px;
+  height: auto;
+  max-width: 100%;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInFromRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 767px) {
+  .container {
+    width: 92%;
+    margin: 24px auto;
+    padding: 20px;
+    border-radius: 22px;
+  }
+
+  .container h1 {
+    margin-top: 20px;
+    font-size: 1.7rem;
+  }
+
+  .background {
+    min-height: 220px;
+    margin-top: 20px;
+  }
+
+  .pd-form {
+    padding-top: 100px;
+  }
+
+  #logo {
+    top: -5px;
+    right: 10px;
+  }
+
+  #logo img {
+    width: 115px;
+  }
+
+  button.btn {
+    width: 100%;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    margin: 35px auto;
+  }
+
+  .pd-form {
+    padding-top: 100px;
+  }
+
+  button.btn {
+    width: auto;
+  }
+
+  .background {
+    min-height: 350px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    margin: 40px auto;
+    padding: 30px;
+  }
+
+  .pd-form {
+    padding-top: 120px;
+  }
+
+  .background {
+    min-height: 450px;
+  }
+
+  #logo img {
+    width: 180px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
